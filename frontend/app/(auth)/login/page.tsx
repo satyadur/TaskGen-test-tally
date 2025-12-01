@@ -49,7 +49,7 @@ export default function LoginPage() {
     onSuccess: (data) => {
       login(data, data.token);
       toast.success("Welcome back!");
-      router.push("/dashboard");
+      router.push("/");
     },
     onError: (error: ApiError) => {
       const message =
