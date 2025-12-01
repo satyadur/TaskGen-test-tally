@@ -1,0 +1,69 @@
+# Node modules
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Logs
+logs/
+*.log
+*.tmp
+*.out
+*.err
+log.txt
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+tmp/
+temp/
+coverage/
+.cache/
+.cache-loader/
+.eslintcache
+
+# OS/System files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# TypeScript
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# Optional npm cache
+.npm/
+
+# PM2 logs and dumps
+.pids
+*.pid
+*.seed
+*.pid.lock
+.tmp/
+
+# MacOS
+.AppleDouble
+.LSOverride
+
+# dotenv backups
+.env.backup
+.env.bak
+
+# Prisma (if using)
+prisma/migrations/*/README.md
+
+# Docker
+docker-data/
